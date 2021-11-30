@@ -3,7 +3,7 @@ Automation and Make: Setup
 Files
 You need to download some files to follow this lesson:
 
-Download make-lesson.zip.
+###Download make-lesson.zip.
 
 Move make-lesson.zip into a directory which you can access via your bash shell.
 
@@ -13,10 +13,10 @@ Navigate to the directory where you downloaded the file.
 
 Unpack make-lesson.zip:
 
-$ unzip make-lesson.zip
+##$ unzip make-lesson.zip
 Change into the make-lesson directory:
 
-$ cd make-lesson
+##$ cd make-lesson
 Software
 You also need to have the following software installed on your computer to follow this lesson:
 
